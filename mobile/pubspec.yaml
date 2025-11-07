@@ -1,0 +1,23 @@
+name: uber_salon
+description: Uber-style salon & barber booking app (MVP)
+publish_to: 'none'
+version: 0.1.0+1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  firebase_core: ^2.4.0
+  firebase_auth: ^4.2.0
+  cloud_firestore: ^4.4.0
+  firebase_messaging: ^14.2.0
+  google_maps_flutter: ^2.2.0
+  provider: ^6.0.5
+  http: ^0.13.5
+  intl: ^0.17.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
